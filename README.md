@@ -1,2 +1,2 @@
-# majidnews.com
+# majidlocalnews.com
 i am website develapor
